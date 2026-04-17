@@ -1,0 +1,9 @@
+mesaj="Hayat, siz başka planlar yapark bu fonksiyon birnevi yer değiştirmeye yen başınıza gelenlerdir."
+mesaj= mesaj.replace(' ' ,'*') #burada boşluk görülen yere yıldız eklendi.arıyor.
+print(mesaj)
+mesaj2="En büyük zafer hiç düşmemek değil, her düştüğünde kalkabilmektir."
+mesaj2=mesaj2.replace('ü','u').replace('ş','s').replace('ğ','g').replace('ç', 'c')
+#kısaca Türkçe olan karakterleri ingilizce karakterlere çevirdik 
+mesaj2= mesaj2.center(150)
+#biraz da mesajı ortalamıs olduk ortada duruyor 
+print(mesaj2)
